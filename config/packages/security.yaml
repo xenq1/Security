@@ -10,10 +10,10 @@ security:
             memory:
                 users:
                     admin:
-                        password: '$2y$13$.jrFhvh11js8Qzyp4.9tz.ereUqHvAhlKu6hbiTYiNO7bXhq/yazS'
+                        password: '$2y$13$.jrFhvh11js8Qzyp4.9tz.ereUqHvAhlKu6hbiTYiNO7bXhq/yazS' # password - jeradmin
                         roles: ['ROLE_ADMIN']
                     user:
-                        password: '$2y$13$A0D2xhHP2Elo0sg4fuiwEO5wnD6qIdA5a045Y3Y9VLWiUbtjPaG7q' 
+                        password: '$2y$13$A0D2xhHP2Elo0sg4fuiwEO5wnD6qIdA5a045Y3Y9VLWiUbtjPaG7q' # password - jeruser
                         roles: ['ROLE_USER']
     firewalls:
         dev:
